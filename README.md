@@ -5,7 +5,7 @@
 <!-- tanitim -->
 İBÜ Mobil, İstanbul Beykent Üniversitesi'nin internet sitelerini ve öğrenci için gerekli bilgileri telefonunuzda tek bir uygulamada toplar.
 
-- **Siteler uygulamanın içinde:** Öğrenci Bilgi Sistemi, OİBS, Öğrenci Destek Sistemi, APS, Pusula, PSG, EBYS ve diğer Beykent siteleri sekmelerde açılır; oturumlar hatırlanır, kaldığınız yerden devam edersiniz.
+- **Siteler uygulamanın içinde:** Öğrenci Bilgi Sistemi, OİBS, Öğrenci Destek Sistemi, APS, Pusula, Sınav Bilgi Sistemi, EBYS ve diğer Beykent siteleri sekmelerde açılır; oturumlar hatırlanır, kaldığınız yerden devam edersiniz.
 - **Duyurular, Etkinlikler ve Haberler:** Üniversitenin güncel listeleri uygulama içinde; isterseniz yeni içerik çıktığında bildirim alırsınız.
 - **Derslerim:** Haftalık ders programınızı ve sınav tarihlerinizi girin; dersten ve sınavdan önce hatırlatma gelsin.
 - **Akademik takvim:** Üniversite sitesindeki takvim birim birim listelenir; önemli tarihleri telefon takviminize ekleyebilirsiniz.
@@ -17,7 +17,7 @@
 
 İBÜ Mobil brings Istanbul Beykent University's websites and the information students need together in one app on your phone.
 
-- **Sites inside the app:** Student Information System, OİBS, Student Support System, APS, Pusula, PSG, EBYS and other Beykent sites open in tabs; sign-ins are remembered and you continue where you left off.
+- **Sites inside the app:** Student Information System, OİBS, Student Support System, APS, Pusula, Exam Information System, EBYS and other Beykent sites open in tabs; sign-ins are remembered and you continue where you left off.
 - **Announcements, Events and News:** The university's latest lists inside the app, with optional notifications for new items.
 - **My classes:** Enter your weekly timetable and exam dates and get reminders before classes and exams.
 - **Academic calendar:** The calendar from the university website, unit by unit; add important dates to your phone's calendar.
