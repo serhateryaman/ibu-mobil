@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.1",
+  "versionCode": 6,
+  "versionName": "1.4",
   "apk": "https://github.com/serhateryaman/ibu-mobil/releases/latest/download/IBU-Mobil.apk",
-  "notes": "PSG (Sınav Sistemi) adı Sınav Bilgi Sistemi olarak güncellendi."
+  "notes": "Yenilikler: Beykent e-postasıyla profil, bölüm avatarları, onaylı kişiler ve gruplarla mesajlaşma."
 }
