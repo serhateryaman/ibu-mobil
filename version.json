@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4",
+  "versionCode": 7,
+  "versionName": "1.4.1",
   "apk": "https://github.com/serhateryaman/ibu-mobil/releases/latest/download/IBU-Mobil.apk",
-  "notes": "Yenilikler: Beykent e-postasıyla profil, bölüm avatarları, onaylı kişiler ve gruplarla mesajlaşma."
+  "notes": "Profil avatarları artık tüm lisans ve ön lisans programlarını kapsıyor (fakülte ve yüksekokula göre, aramalı)."
 }
