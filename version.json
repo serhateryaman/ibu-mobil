@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5",
+  "versionCode": 9,
+  "versionName": "1.6",
   "apk": "https://github.com/serhateryaman/ibu-mobil/releases/latest/download/IBU-Mobil.apk",
-  "notes": "Yeni özgün logo; açık/koyu tema ve yazı boyutu; bölümünüzle ilgili duyurular en üstte; devamsızlık takibi ve not ortalaması; mesajlarda okundu bilgisi, silme, arama ve şikâyet; uygulama kapalıyken mesaj bildirimi."
+  "notes": "Ana sayfada üniversite, enstitü, fakülte ve yüksekokul kutuları (192 bölüm), düzenlenebilir kutular; Drive/OneDrive yedekleme ve isteğe bağlı haftalık otomatik yedek; akademik personel rehberi; kampüs haritası ve sanal gezinti; OBS'den ders programı aktarma; sınavları takvime ekleme; emoji tepkileri; Mezun Ağı."
 }
