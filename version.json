@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7",
+  "versionCode": 11,
+  "versionName": "1.8",
   "apk": "https://github.com/serhateryaman/ibu-mobil/releases/latest/download/IBU-Mobil.apk",
   "desktop": "https://github.com/serhateryaman/ibu-mobil/releases/latest/download/IBU-Masaustu.msi",
-  "notes": "Kendi belirlediğiniz hatırlatma süreleri (dakika, saat, gün), haftalık tekrar ve tatillerde susma; Bugün kartı; ödevler ve ders notları; hedef ortalama; Sınav Bilgi Sistemi'nden sınav aktarma; ders programını görsel olarak paylaşma; ilk açılışta öğrenci veya personel seçimi ve personel modu (gözetmenlik, yapılacaklar, toplantılar, ders telafisi, görüşme saatleri); haftalık renkli ders tablosu; kalan günü gösteren akademik takvim; üniversite renklerinde yeni görünüm, yeni logo ve siteler, fakülteler ve ana sayfa kutuları için renkli görseller; yenilenen ana ekran widget'ı; her bildirim türüne özgün ses."
+  "notes": "Bilgi Paketi (tüm programların ders planları ve ders ayrıntıları, internetsiz de açılır); OBS'den ders puanları ve yeni puanların vurgulanması; mezuniyet ilerlemesi; birimleri, bölümleri, personeli ve dersleri arayan genel arama; akademik takvim geri sayım bildirimleri; ders kanalları ve dosya paylaşımı; rehberde görüşme saatleri; mesajlarda Benden sil ve Herkesten sil."
 }
