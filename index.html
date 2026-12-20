@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>İBÜ Mobil indir</title>
+<title>İBÜ Mobil ve İBÜ Masaüstü indir</title>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121011);--ink:light-dark(#231f20,#f1eeea);--band:#231f20;--acc:#ffdd00;--mut:light-dark(#57514f,#c9c4bf);--card:light-dark(#f5f3ee,#231f20)}
 *{box-sizing:border-box;min-width:0}
@@ -21,6 +21,8 @@ ol{margin:0;padding-left:20px}li{margin:6px 0}
 input{width:100%;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--mut);background:var(--bg);color:var(--ink)}
 .wide{grid-column:1/-1}ul{margin:0;padding-left:20px}
 .note{border-left:4px solid var(--acc);padding:12px 16px;margin:0 16px 32px;color:var(--mut)}
+.alt{background:transparent;color:#ffdd00;border:2px solid #ffdd00;padding:12px 24px;margin-top:12px}
+a{color:light-dark(#0072a3,#5cc8f5)}.dl{margin-right:8px}.alt{color:#ffdd00}.row{margin:16px 0 0}
 small{color:var(--mut)}
 </style>
 </head>
@@ -29,6 +31,7 @@ small{color:var(--mut)}
 <img src="logo.svg" alt="" width="56" height="56" style="vertical-align:middle;margin-right:12px;border-radius:14px"><h1 style="display:inline;vertical-align:middle">İBÜ Mobil</h1>
 <p>Beykent sitelerine tek uygulamadan girin: sekmeler, kayıtlı oturum, duyurular, etkinlikler ve haberler, ders programı ve sınav hatırlatmaları, akademik takvim, yerleşkeler ve rehber. Android 8 ve üzeri.</p>
 <a class="dl" href="https://github.com/serhateryaman/ibu-mobil/releases/latest/download/IBU-Mobil.apk">APK'yı indir (sürüm 1.7)</a>
+<a class="dl alt" href="#masaustu">Windows sürümü: İBÜ Masaüstü</a>
 </div></header>
 <div class="w grid">
 <!-- tanitim --><div class="card wide"><h2>Neler yapabilirsiniz?</h2><p>İBÜ Mobil, İstanbul Beykent Üniversitesi&#x27;nin internet siteleri ile öğrenci ve personele gerekli bilgileri telefonunuzda tek bir uygulamada toplar.</p><ul><li><b>Siteler uygulamanın içinde:</b> Öğrenci Bilgi Sistemi, OİBS, Öğrenci Destek Sistemi, APS, Pusula, Sınav Bilgi Sistemi, Elektronik Belge Yönetim Sistemi ve diğer Beykent siteleri sekmelerde açılır; oturumlar hatırlanır, kaldığınız yerden devam edersiniz. Enstitü, fakülte ve yüksekokul kutularından tüm bölüm ve programların sitelerine tek dokunuşla ulaşın.</li><li><b>Duyurular, Etkinlikler ve Haberler:</b> Üniversitenin güncel listeleri uygulama içinde; bölümünüzle ilgili olanlar en üstte. İsterseniz yeni içerik çıktığında bildirim alırsınız.</li><li><b>Mesajlar:</b> Yalnızca Beykent e-postasıyla oluşturulan, doğrulanmış profil. Tüm lisans ve ön lisans programlarından bölüm avatarı ve Hakkında yazısı; onaylı kişiler ve gruplarla anlık metin mesajlaşması, okundu bilgisi, emoji tepkileri, mesaj silme, sohbette arama, şikâyet ve engelleme, uygulama kapalıyken mesaj bildirimi.</li><li><b>Derslerim:</b> Haftalık ders programınızı, sınavlarınızı ve ödevlerinizi girin ya da OBS ve Sınav Bilgi Sistemi&#x27;nden aktarın. Hatırlatma sürelerini siz belirleyin; ders hatırlatmaları her hafta tekrarlanır, tatillerde susar. Devamsızlık, not ortalaması ve hedef ortalama hesabı; derslerin renklerle ayrıldığı haftalık tablo ve programı görsel olarak paylaşma.</li><li><b>Personel için:</b> İlk açılışta öğrenci ya da personel olduğunuzu seçersiniz. Personel modunda: Elektronik Belge Yönetim Sistemi, APS, OBS, Pusula ve diğer personel sistemleri önde; verdiğiniz dersler, gözetmenlik görevleri, son tarihler, toplantılar, ders telafisi ve gruba duyuru, profilde görüşme saatleri.</li><li><b>Akademik takvim:</b> Üniversite sitesindeki takvim birim birim listelenir; yaklaşan tarihler kalan günle görünür, önemli tarihleri telefon takviminize ekleyebilirsiniz.</li><li><b>Yerleşkeler ve Üniversite İletişim:</b> Dört yerleşkenin adresi ve yol tarifi, revir ve shuttle saatleri, birimlerin telefon ve e-posta bilgileri. Kampüs haritası, sanal gezinti ve tüm birimlerin akademik personel rehberi.</li><li><b>Pratik araçlar:</b> Sayfada arama, paylaşma, PDF olarak kaydetme, dosya yükleme ve indirme, favoriler, ana ekran kısayolları ve sıradaki dersi, kısayolları ve yeni içerik sayılarını gösteren widget.</li><li><b>Güvenli ve kişisel:</b> Beykent bağlantıları Chrome yerine uygulamada açılır; şifre kaydetme, parmak izi kilidi, açık/koyu tema, yazı boyutu, Drive/OneDrive yedekleme (isteğe bağlı olarak her hafta otomatik), Türkçe ve İngilizce dil desteği.</li></ul></div><!-- /tanitim -->
@@ -44,7 +47,17 @@ small{color:var(--mut)}
 <input id="u" type="url" placeholder="https://...">
 </div>
 </div>
-<p class="note w">İBÜ Mobil, İstanbul Beykent Üniversitesi'nin resmi bir uygulaması değildir. Geliştirici: Serhat ERYAMAN.</p>
+<section id="masaustu" class="w grid">
+<div class="card wide"><h2>İBÜ Masaüstü (Windows)</h2>
+<!-- masaustu --><p>İBÜ Masaüstü, İstanbul Beykent Üniversitesi&#x27;nin internet siteleri ile öğrenci ve personele gerekli bilgileri bilgisayarınızda tek bir uygulamada toplar. İBÜ Mobil&#x27;in Windows sürümüdür.</p><ul><li><b>Siteler uygulamanın içinde:</b> Öğrenci Bilgi Sistemi, Pusula, Sınav Bilgi Sistemi, APS, Elektronik Belge Yönetim Sistemi ve diğer Beykent siteleri sekmelerde açılır; oturumlar hatırlanır. Enstitü, fakülte ve yüksekokul kutularından tüm bölüm ve programların sitelerine ulaşın.</li><li><b>Duyurular, Etkinlikler ve Haberler:</b> Üniversitenin güncel listeleri uygulama içinde; bölümünüzle ilgili olanlar en üstte. İsterseniz yeni içerik çıktığında bildirim alırsınız.</li><li><b>Mesajlar:</b> Telefonunuzdaki İBÜ Mobil ile aynı profil: Beykent e-postanızla giriş yapın, onaylı kişiler ve gruplarla bilgisayardan da yazışın.</li><li><b>Derslerim:</b> Haftalık ders programı, sınavlar, ödevler, devamsızlık ve not ortalaması. Programınızı OBS&#x27;den, sınavlarınızı Sınav Bilgi Sistemi&#x27;nden aktarın; hatırlatma sürelerini siz belirleyin.</li><li><b>Personel için:</b> Personel modunda personel sistemleri önde; verdiğiniz dersler, gözetmenlik görevleri, son tarihler, toplantılar ve ders telafisi.</li><li><b>Takvim, yerleşkeler ve iletişim:</b> Kalan günü gösteren akademik takvim, yerleşke adresleri ve haritaları, birimlerin iletişim bilgileri ve akademik personel rehberi.</li><li><b>Telefonunuzla birlikte:</b> İBÜ Mobil&#x27;de aldığınız yedeği açarak ders programınızı, sınavlarınızı ve site listenizi bilgisayara taşıyın; tersi de mümkün.</li></ul><!-- /masaustu -->
+<p class="row"><a class="dl" href="https://github.com/serhateryaman/ibu-mobil/releases/latest/download/IBU-Masaustu.msi">Windows için indir (sürüm 1.7)</a></p></div>
+<div class="card wide"><h2>Bilgisayara kurulum</h2><ol>
+<li>Yukarıdaki butonla kurulum dosyasını (MSI) indirip açın. Windows 10 veya 11 (64 bit) gerekir.</li>
+<li>Kurulum dosyası henüz dijital olarak imzalı değildir; bu yüzden Windows "Bilinmeyen yayımcı" uyarısı gösterebilir. Dosyayı yalnızca bu sayfadan indirin. Devam etmek isterseniz "Ek bilgi" &gt; "Yine de çalıştır"ı seçin.</li>
+<li>Kurulum bitince İBÜ Masaüstü'nü Başlat menüsünden açın.</li>
+</ol></div>
+</section>
+<p class="note w">İBÜ Mobil ve İBÜ Masaüstü, İstanbul Beykent Üniversitesi'nin resmi uygulamaları değildir. Geliştirici: Serhat ERYAMAN. <a href="gizlilik.html">Gizlilik politikası</a></p>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>{
 const box=document.getElementById('qr'),u=document.getElementById('u');
