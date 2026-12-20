@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6",
+  "versionCode": 10,
+  "versionName": "1.7",
   "apk": "https://github.com/serhateryaman/ibu-mobil/releases/latest/download/IBU-Mobil.apk",
-  "notes": "Ana sayfada üniversite, enstitü, fakülte ve yüksekokul kutuları (192 bölüm), düzenlenebilir kutular; Drive/OneDrive yedekleme ve isteğe bağlı haftalık otomatik yedek; akademik personel rehberi; kampüs haritası ve sanal gezinti; OBS'den ders programı aktarma; sınavları takvime ekleme; emoji tepkileri; Mezun Ağı."
+  "notes": "Kendi belirlediğiniz hatırlatma süreleri (dakika, saat, gün), haftalık tekrar ve tatillerde susma; Bugün kartı; ödevler ve ders notları; hedef ortalama; Sınav Bilgi Sistemi'nden sınav aktarma; ders programını görsel olarak paylaşma; ilk açılışta öğrenci veya personel seçimi ve personel modu (gözetmenlik, yapılacaklar, toplantılar, ders telafisi, görüşme saatleri); haftalık renkli ders tablosu; kalan günü gösteren akademik takvim; üniversite renklerinde yeni görünüm, yeni logo ve siteler, fakülteler ve ana sayfa kutuları için renkli görseller; yenilenen ana ekran widget'ı; her bildirim türüne özgün ses."
 }
