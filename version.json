@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8",
+  "versionCode": 12,
+  "versionName": "1.8.1",
   "apk": "https://github.com/serhateryaman/ibu-mobil/releases/latest/download/IBU-Mobil.apk",
   "desktop": "https://github.com/serhateryaman/ibu-mobil/releases/latest/download/IBU-Masaustu.msi",
-  "notes": "Bilgi Paketi (tüm programların ders planları ve ders ayrıntıları, internetsiz de açılır); OBS'den ders puanları ve yeni puanların vurgulanması; mezuniyet ilerlemesi; birimleri, bölümleri, personeli ve dersleri arayan genel arama; akademik takvim geri sayım bildirimleri; ders kanalları ve dosya paylaşımı; rehberde görüşme saatleri; mesajlarda Benden sil ve Herkesten sil."
+  "notes": "Derslerim'de yeni Notlar sekmesi (Pusula'dan ders materyalleri ve sanal sınıf kayıtları, kendi notlarınız); öğrenci ve personel için yeni sekme sırası; OBS ders programı aktarımı düzeltmeleri; uzun sınav adları tam görünür; aramada Türkçe harfsiz yazım; bildirimde yeni logo."
 }
